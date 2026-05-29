@@ -1,0 +1,521 @@
+.App {
+  text-align: center;
+}
+
+header {
+  height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+.logo{
+  width: 40px;
+  height: 40px;
+  padding-right: 20px;
+}
+
+.eth{
+  width: 20px;
+  height: 20px;
+  padding-right: 10px;
+
+}
+
+.leftH {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.rightH {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.headerItem {
+  padding: 10px;
+  padding-left: 15px;
+  padding-right: 15px;
+  border-radius: 5px;
+  font-weight: 500;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+}
+
+.headerItem:hover {
+  background-color: rgb(34, 42, 58);
+  cursor: pointer;
+}
+
+.connectButton {
+  background-color: #243056; 
+  padding: 10px;
+  padding-right: 20px;
+  padding-left: 20px;
+  border-radius: 100px;
+  color: #5981F3;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.connectButton:hover {
+  cursor: pointer;
+  color: #3b4874
+}
+
+.mainWindow {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Hero and features */
+.hero {
+  width: 100%;
+  padding: 60px 20px 30px;
+  background: linear-gradient(180deg, rgba(9,16,28,1) 0%, rgba(14,17,27,1) 100%);
+  display: flex;
+  justify-content: center;
+  color: white;
+}
+.heroInner {
+  max-width: 1000px;
+  text-align: center;
+}
+.heroLogo { width: 84px; height: 84px; margin: 0 auto 12px; }
+.heroTitle { font-size: 42px; margin: 0; color: #ffffff; }
+.heroSubtitle { color: #9aa4c3; margin-top: 8px; margin-bottom: 18px; }
+.heroCTAs { display:flex; justify-content:center; gap:8px; flex-wrap:wrap; }
+
+.featuresSection { max-width: 1100px; width: 100%; padding: 30px 16px; }
+.featureCard { text-align: center; border-radius: 12px; background: #0E111B; border: 1px solid #21273a; }
+.featureIcon { font-size: 28px; margin-bottom: 8px; }
+.featureText { color: #9aa4c3; font-size: 13px; }
+
+/* Settings page styles */
+.settingsHero {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 28px 12px 8px;
+  background: linear-gradient(180deg, rgba(6,12,22,1) 0%, rgba(10,14,22,0.9) 100%);
+}
+.settingsHeroLogo { width: 64px; height: 64px; margin-right: 12px; }
+.settingsHeroText { text-align: center; color: white; }
+.settingsCard { background: #0E111B; border: 1px solid #21273a; border-radius: 14px; }
+.SettingItem { display:flex; justify-content:space-between; align-items:center; }
+.sectionHeader { color:#9aa4c3; font-size:12px; text-transform:uppercase; margin:10px 0; }
+
+/* Phantom-like refinements */
+.hero { background: linear-gradient(180deg,#090b10 0%, #0f1724 100%); box-shadow: inset 0 -6px 30px rgba(0,0,0,0.6); }
+.heroInner { padding: 36px 20px; border-radius: 12px; }
+.totalBalanceCard { background: linear-gradient(180deg, rgba(14,17,27,0.6), rgba(14,17,27,0.4)); border: 1px solid rgba(89,129,243,0.06); }
+.aboutPage { padding: 24px; }
+.aboutHero { display:flex; align-items:center; gap:16px; justify-content:center; padding: 28px 12px; color:white; }
+.aboutLogo { width:72px; height:72px; }
+.aboutHeroText h1 { margin:0; font-size:36px; }
+.aboutSubtitle { color:#9aa4c3; margin-top:6px }
+.aboutContent { max-width:1100px; margin: 20px auto; }
+.aboutCard { border-radius:12px; }
+
+.recentActivityCard { margin-top: 20px; background: #0E111B; border: 1px solid #21273a; border-radius: 12px; padding: 16px; }
+
+/* Home extras */
+.homeExtras { padding: 8px 12px; }
+.popularTokens { display:flex; flex-direction:column; gap:10px; margin-top:8px }
+.tokenChip { display:flex; align-items:center; gap:10px; padding:8px; background:#0b0f16; border-radius:8px; border:1px solid #21273a }
+.predictionsGrid { display:flex; gap:8px; margin-top:8px }
+.predictionCard { background:#071024; padding:8px 12px; border-radius:8px; border:1px solid #152233; text-align:center }
+.perpList { display:flex; flex-direction:column; gap:8px; margin-top:8px }
+.perpItem { display:flex; justify-content:space-between; padding:8px; background:#071024; border-radius:8px; border:1px solid #152233 }
+.followingList { display:flex; flex-direction:column; gap:8px; margin-top:8px }
+.followingItem { padding:8px; background:#071024; border-radius:8px; border:1px solid #152233; color:white }
+
+/* Chat styles */
+.aboutPage, .mainWindow { }
+.statCard h3 { margin: 0 0 8px 0; }
+.popularTokens .tokenChip Button { margin-left: auto; }
+.tokenChip .ant-avatar { flex: 0 0 auto }
+.predictionCard { width: 80px }
+.perpItem, .tokenChip, .predictionCard { display:flex; align-items:center }
+.tokenChip div { display:flex; flex-direction:column }
+.ant-list-item { background: transparent }
+
+.link {
+  text-decoration: none;
+  color: white;
+}
+
+.link.active {
+  color: #5981F3;
+}
+
+.tradeBox {
+  width: 400px;
+  background-color: #0E111B;
+  border: 2px solid #21273a;
+  min-height: 300px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+
+.tradeBoxHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 98%;
+}
+
+.cog {
+  color: #51586f;
+  transition: 0.3s;
+}
+
+.cog:hover {
+  color: white;
+  rotate: 90deg;
+  cursor: pointer;
+}
+
+.switchButton {
+  background-color: #3a4157;
+  width: 25px;
+  height: 25px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  border-radius: 8px;
+  position: absolute;
+  top: 86px;
+  left: 180px;
+  color: #5F6783;
+  border: 3px solid #0E111B;
+  font-size: 12px;
+  transition: 0.3s
+}
+
+.inputFieldContainer {
+  position: relative;
+  margin-bottom: 10px; /* Space between input pairs */
+}
+
+.inputFieldContainer .ant-input {
+  padding-right: 100px; /* Make space for asset selector */
+}
+
+.assetBalance {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 12px;
+  color: #5F6783;
+}
+
+.maxButton {
+  margin-left: 8px;
+  background-color: #5981F3;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.maxButton:hover {
+  background-color: #4a6edb;
+}
+
+.dollarAmount {
+  position: absolute;
+  top: 38px; /* Adjust based on Ant Design Input height */
+  left: 0;
+  font-size: 10px;
+  color: #5F6783;
+}
+
+.switchButton:hover {
+  color: white;
+  cursor: pointer;
+}
+
+.inputs {
+  position: relative;
+}
+
+.assetOne {
+  position: absolute;
+  min-width: 50px;
+  height: 30px;
+  background-color: #3a4157;
+  top: 36px;
+  right: 20px;
+  border-radius: 100px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 5px;
+  font-weight: bold;
+  font-size: 17px;
+  padding-right: 8px;
+}
+
+.assetTwo {
+  position: absolute;
+  min-width: 50px;
+  height: 30px;
+  background-color: #3a4157;
+  top: 135px;
+  right: 20px;
+  border-radius: 100px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 5px;
+  font-weight: bold;
+  font-size: 17px;
+  padding-right: 8px;
+}
+
+.assetOne:hover{
+  cursor: pointer;
+}
+
+.assetTwo:hover{
+  cursor: pointer;
+}
+
+.assetLogo {
+  height: 22px;
+  margin-left: 5px;
+}
+
+.swapButton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #243056; 
+  width: calc(100%);
+  height: 55px;
+  font-size: 20px;
+  border-radius: 12px;
+  color: #5981F3;
+  font-weight: bold;
+  transition: 0.3s;
+  margin-bottom: 30px;
+  margin-top: 8px;
+}
+
+.swapButton[disabled] {
+  background-color: #243056;
+  opacity: 0.4;
+  color: #5982f39b;
+}
+
+.swapButton[disabled]:hover {
+  cursor: not-allowed;
+  background-color: #243056;
+}
+
+.swapButton:hover {
+  cursor: pointer;
+  background-color: #3b4874
+}
+
+.tokenLogo {
+  height: 40px;
+  width: 40px;
+}
+
+.modalContent {
+  border-top: 1px solid #363e54;
+  /* padding-top: 20px; */
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px
+}
+
+.tokenChoice {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding-left: 20px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.tokenChoice:hover {
+  cursor: pointer;
+  background-color: #1f2639;
+}
+
+.tokenName {
+  margin-left: 10px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.tokenTicker {
+  margin-left: 10px;
+  font-size: 13px;
+  font-weight: 300;
+  color: #51596f;
+}
+
+.chartsPage {
+  max-width: 1000px;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.statCard {
+  background-color: #0E111B !important;
+  border: 1px solid #21273a !important;
+  border-radius: 15px !important;
+}
+
+.statCard .ant-statistic-title {
+  color: #51586f !important;
+}
+
+.statTrend {
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.statTrend.up { color: #3f8600; }
+.statTrend.down { color: #cf1322; }
+
+.chartCard {
+  background-color: #0E111B !important;
+  border: 1px solid #21273a !important;
+  border-radius: 15px !important;
+  color: white !important;
+  height: 300px;
+}
+
+.chartCard .ant-card-head-title {
+  color: white !important;
+}
+
+.chartPlaceholder {
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lineChart {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0px 4px 10px rgba(89, 129, 243, 0.3));
+}
+
+@media (max-width: 768px) {
+  .chartCard {
+    height: auto;
+    min-height: 250px;
+  }
+}
+
+.hamburger {
+  display: none;
+  font-size: 25px;
+  color: #51586f;
+  cursor: pointer;
+  margin-left: 15px;
+}
+
+.mobileNav {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.mobileItem {
+  width: 100%;
+  justify-content: flex-start;
+  padding: 15px 20px;
+}
+
+@media (max-width: 1200px) {
+  .desktopNav {
+    display: none !important;
+  }
+  .hamburger {
+    display: block;
+  }
+  header {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+.rangeSelector .ant-radio-button-wrapper {
+  border-color: #21273a !important;
+}
+
+.rangeSelector .ant-radio-button-wrapper-checked {
+  background-color: #5981F3 !important;
+  border-color: #5981F3 !important;
+}
+
+.historyPage {
+  width: 800px;
+  padding: 20px;
+}
+
+.historyTable {
+  background-color: #0E111B;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.historyTable .ant-table {
+  background: transparent !important;
+  color: white !important;
+}
+
+.historyTable .ant-table-thead > tr > th {
+  background: #1f2639 !important;
+  color: #51586f !important;
+  border-bottom: 1px solid #21273a !important;
+}
+
+.historyTable .ant-table-tbody > tr > td {
+  background: #0E111B !important;
+  border-bottom: 1px solid #21273a !important;
+}
+
+.light-mode {
+  background-color: #f0f2f5;
+}
+
+.light-mode .tradeBox, .light-mode .totalBalanceCard, .light-mode .statCard, .light-mode .chartCard {
+  background-color: #ffffff !important;
+  border-color: #d9d9d9 !important;
+}
+
+.light-mode .link {
+  color: #1f1f1f;
+}
+
+.light-mode .headerItem:hover {
+  background-color: #f5f5f5;
+}

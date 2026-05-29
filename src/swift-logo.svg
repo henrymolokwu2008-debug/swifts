@@ -1,0 +1,10 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="swiftGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5981F3" />
+      <stop offset="100%" stop-color="#AF78FF" />
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="90" stroke="url(#swiftGradient)" stroke-width="12"/>
+  <path d="M115 45L65 110H105L85 165L135 100H95L115 45Z" fill="url(#swiftGradient)"/>
+</svg>

@@ -1,0 +1,66 @@
+[
+  {
+    "ticker": "ETH",
+    "img": "https://cryptologos.cc/logos/ethereum-eth-logo.svg?v=024",
+    "name": "Ethereum",
+    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "decimals": 18,
+    "price": 2000,
+    "balance": 1.5
+  },
+  {
+    "ticker": "DAI",
+    "img": "https://cryptologos.cc/logos/multi-collateral-dai-dai-logo.svg?v=024",
+    "name": "Dai Stablecoin",
+    "address": "0x6b175474e89094c44da98b954eedeac495271d0f",
+    "decimals": 18,
+    "price": 1,
+    "balance": 500.0
+  },
+  {
+    "ticker": "USDC",
+    "img": "https://cryptologos.cc/logos/usd-coin-usdc-logo.svg?v=024",
+    "name": "USD Coin",
+    "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "decimals": 6,
+    "price": 1,
+    "balance": 250.0
+  }
+  ,
+  {
+    "ticker": "USDT",
+    "img": "https://cryptologos.cc/logos/tether-usdt-logo.svg?v=024",
+    "name": "Tether USD",
+    "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+    "decimals": 6,
+    "price": 1,
+    "balance": 150.0
+  },
+  {
+    "ticker": "WBTC",
+    "img": "https://cryptologos.cc/logos/wrapped-bitcoin-wbtc-logo.svg?v=024",
+    "name": "Wrapped Bitcoin",
+    "address": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+    "decimals": 8,
+    "price": 30000,
+    "balance": 0.05
+  },
+  {
+    "ticker": "LINK",
+    "img": "https://cryptologos.cc/logos/chainlink-link-logo.svg?v=024",
+    "name": "Chainlink",
+    "address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+    "decimals": 18,
+    "price": 7.5,
+    "balance": 20
+  },
+  {
+    "ticker": "UNI",
+    "img": "https://cryptologos.cc/logos/uniswap-uni-logo.svg?v=024",
+    "name": "Uniswap",
+    "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+    "decimals": 18,
+    "price": 6,
+    "balance": 10
+  }
+]
